@@ -1,0 +1,50 @@
+[
+  {
+    "id": "T-101",
+    "priority": "High",
+    "title": "VPN Connection Failure",
+    "body": "Employee cannot connect to company VPN."
+  },
+  {
+    "id": "T-102",
+    "priority": "Medium",
+    "title": "Laptop Request",
+    "body": "Employee needs a new laptop."
+  },
+  {
+    "id": "T-103",
+    "priority": "Low",
+    "title": "Password Reset",
+    "body": "Employee needs password assistance."
+  },
+  {
+    "id": "T-104",
+    "priority": "High",
+    "title": "System Access",
+    "body": "Employee cannot access internal systems."
+  },
+  {
+    "id": "T-105",
+    "priority": "Medium",
+    "title": "Equipment Damage",
+    "body": "Employee reports a damaged keyboard."
+  },
+  {
+    "id": "T-106",
+    "priority": "Low",
+    "title": "Software Installation",
+    "body": "Employee requests approved software."
+  },
+  {
+    "id": "T-107",
+    "priority": "Medium",
+    "title": "Internet Connectivity",
+    "body": "Employee reports unstable internet."
+  },
+  {
+    "id": "T-108",
+    "priority": "High",
+    "title": "Account Security",
+    "body": "Employee reports suspicious account activity."
+  }
+]
